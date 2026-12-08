@@ -1,0 +1,26 @@
+X:1
+T:Master Mind
+M:4/4
+L:1/8
+Q:"Moderately fast" 1/4=116
+%%score {RH | LH}
+V:RH clef=treble
+V:LH clef=bass
+K:C
+[V:RH] z2 (!f!!1!c2 c2 !3!_e2 | d2 _e2 f2 d2) | z2 (_e2 e2 c2 | !2!d2 !5!g2 g4) |
+[V:LH] !1!C,8 | !2!_B,,8 | !3!_A,,8 | !4!G,,8 |
+%
+[V:RH] z2 (c2 c2 _e2 | d2 _e2 f2 d2) | (_ed c2) (ed c2) | (d2 g2 gf _ed) |
+[V:LH] C,8 | _B,,8 | _A,,8 | G,,8 |
+%
+[V:RH] z2 (!p!!5!gf _e2 c2 | [!2!d!3!_e]2 c2 [de]2 c2) | z2 (!mp!gf _e2 c2 | [d_e]2 g2 g4) |
+[V:LH] C,8- | C,8 | _B,,8- | _B,,8 |
+%
+[V:RH] z2 (!mf!gf _e2 c2 | [d_e]2 c2 [de]2 c2) | !<(!(d2 g2 g4) | (g2 g2 gf _e!<)!d) |
+[V:LH] _A,,8- | _A,,8 | G,,8- | G,,8 |
+%
+[V:RH] z2 (!f!!1!c2 c2 !3!_e2 | d2 _e2 f2 d2) | z2 (_e2 e2 c2 | !2!d2 !5!g2 g4) |
+[V:LH] !1!C,8 | !2!_B,,8 | !3!_A,,8 | !4!G,,8 |
+%
+[V:RH] z2 (c2 c2 _e2 | d2 _e2 f2 d2) | ("_rit."_ed c2 d2 d2 | c2) z2 !fermata!"^8va""_p subito"[c_ef]4 y |]
+[V:LH] C,8 | _B,,8 | _A,,4 G,,4 | C,2 z2 "_Ped."!fermata!C,,4 "_*"y |]
