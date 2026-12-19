@@ -1,0 +1,29 @@
+X:1
+T:演艺人（低声部）
+C:Scott Joplin · arr. DB/CM
+M:4/4
+L:1/8
+Q:"Presto" 1/4=160
+%%staffsep 102
+%%score {RH | LH}
+V:RH clef=bass
+V:LH clef=bass
+K:C
+[V:RH] z8 | !f!(!4!DEC!2!A,- A,B, .G,2) | (DECA,- A,!4!B,A,!2!_A,) | !1!G,2 z2 !>!"^5""^3""^1""^ "[G,B,D]2 z2 |
+[V:LH] z8 | (!2!D,E,C,!4!A,,- A,,B,, .G,,2) | (D,E,C,A,,- A,,"_2"B,,A,,"_4"_A,,) | !>!.!5!G,,2 z2 !>!.G,,2 z2 |
+[V:RH] !p!z2 [!1!E,!2!G,!5!C]2 z2 [!1!E,!4!_B,!5!C]2 | !<(!z2 [!1!F,!3!A,!5!C]2 z2 !<)![E,G,C]2 | !f!z2 [E,G,C]2 z2 [!1!F,!2!G,!5!B,]2 | [E,G,C]6 z2 |
+[V:LH] !1!C,2 z2 !5!E,,2 z2 | !2!F,,2 z2 E,,2 z2 | G,,2 z2 G,,2 z2 | C,2 G,,2 C,,2 z2 |
+[V:RH] !p!z2 [E,G,C]2 z2 [E,_B,C]2 | !<(!z2 [F,A,C]2 !tenuto!!1!E,2 !<)!!tenuto!!2!_E,2 | !f!z2 [!1!^F,!3!A,!5!C]2 z2 [F,A,C]2 | [!1!D,!3!G,!5!B,]6 !p!z2 |
+[V:LH] C,2 z2 E,,2 z2 | !2!F,,2 z2 !tenuto!!3!E,,2 !tenuto!!4!_E,,2 | D,,2 z2 D,,2 z2 | !1!G,,2 !tenuto!!5!G,,,2 !tenuto!A,,,2 !tenuto!B,,,2 |
+[V:RH] z2 [E,G,C]2 z2 [E,_B,C]2 | !<(!z2 [F,A,C]2 z2 !<)![E,G,C]2 | !f!z2 [E,G,C]2 z2 [F,G,B,]2 | [E,G,C]6 z2 | [K:clef=treble] [!1!C!3!E!5!G]4 [!1!C!3!G!5!_B]4 | [!1!C!3!F!5!A]4 [!1!C!3!F!4!_A]4 | [K:clef=treble] [CEG]4 [!1!D!3!F!4!G]4 | [CEG]6 z2 |
+[V:LH] !5!C,,2 z2 E,,2 z2 | F,,2 z2 E,,2 z2 | G,,2 z2 G,,2 z2 | !1!C,2 !3!G,,2 !5!C,,2 z2 | !5!C,,4 E,,4 | F,,4 F,,4 | G,,4 G,,4 | C,2 G,,2 C,,2 z2 |
+[V:RH] [K:clef=bass] !f!z2 [!1!G,!3!C!5!E]2 z2 [G,CE]2 | z2 [G,CE]2 !p!z2 [G,CE]2 | z2 [!1!F,!2!A,!3!C!5!F]2 z2 [!1!F,!3!_A,!5!C]2 | z2 [!1!G,!4!C]2 z2 [!1!G,!3!B,]2 |
+[V:LH] !1!C,2 z2 !4!G,,2 z2 | C,2 z2 G,,2 z2 | !5!F,,2 z2 !1!F,2 z2 | !1!E,2 z2 !5!G,,2 z2 |
+[V:RH] !f!z2 [E,G,C]2 z2 [E,G,C]2 | z2 [E,G,C]2 z2 [E,G,C]2 | z2 [!1!G,!3!B,!5!D]2 z2 [!1!^F,!3!A,!5!C]2 | [!1!D,!3!G,!5!B,]8 |
+[V:LH] C,2 z2 G,,2 z2 | C,2 z2 G,,2 z2 | D,,2 z2 D,,2 z2 | !1!G,,2 F,,2 E,,2 D,,2 |
+[V:RH] z2 [E,G,C]2 z2 [E,G,C]2 | z2 [E,G,C]2 z2 [E,G,C]2 | z2 [F,A,C]2 z2 [F,_A,C]2 | z2 [!1!G,!3!C!5!E]2 !p!z2 [!1!_B,!2!C!5!E]2 |
+[V:LH] !5!C,,2 z2 !1!G,,2 z2 | C,,2 z2 G,,2 z2 | F,,2 z2 F,2 z2 | !3!E,,2 z2 !5!C,,2 z2 |
+[V:RH] !tenuto![!1!A,!2!C!5!F]2 !tenuto![A,CF]2 !tenuto![!1!A,!2!C!4!^D]2 !tenuto![A,CD]2 | !<(!!tenuto![!1!G,!3!C!5!E]2 !tenuto![G,CE]2 !tenuto![G,CE]2 !tenuto![G,CE]2 | [!1!^F,!3!A,!5!D]4 [!1!=F,!2!G,!5!B,] [F,G,B,]2 !<)!!f![!1!E,!2!G,!5!C]- | [E,G,C]4 z2 z2 |
+[V:LH] !tenuto!!3!F,,2 !tenuto!F,,2 !tenuto!!2!^F,,2 !tenuto!F,,2 | !tenuto!!1!G,,2 !tenuto!G,,2 !tenuto!G,,2 !tenuto!G,,2 | !tenuto!!5!D,,2 !tenuto!D,,2 !tenuto!!2!G,,2 !tenuto!G,,2 | C,2 G,,2 C,,2 z2 |
+[V:RH] z2 [!1!E,!2!G,!5!C]2 z2 [E,_B,C]2 | !<(!z2 [F,A,C]2 z2 !<)![E,G,C]2 | !f!z2 [E,G,C]2 z2 [F,G,B,]2 | [E,G,C]6 z2 | [K:clef=treble] [!1!C!3!E!5!G]4 [CG_B]4 | [CFA]4 [CF_A]4 | [K:clef=treble] [CEG]4 [DFG]4 | [CEG]6 z2 |]
+[V:LH] !5!C,,2 z2 E,,2 z2 | F,,2 z2 E,,2 z2 | G,,2 z2 G,,2 z2 | C,2 G,,2 C,,2 z2 | !5!C,,4 E,,4 | F,,4 F,,4 | G,,4 G,,4 | C,2 G,,2 C,,2 z2 |]

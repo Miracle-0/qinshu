@@ -1,0 +1,17 @@
+X:1
+T:合奏：Amazing Grace（低声部）
+M:3/4
+L:1/8
+Q:"Moderately slow" 1/4=76
+%%score {RH | LH}
+V:RH clef=bass
+V:LH clef=bass
+K:C
+[V:RH] z2 | z2 D,E, G,2 | z2 D,E, G,2 | z2 G,A, C2 | z2 D,E, G,2 | z2 G,A, C2 |
+[V:LH] "_with pedal"z2 | !mf!C,,G,, z2 z2 | C,,G,, z2 z2 | F,,C, z2 z2 | C,,G,, z2 z2 | A,,E, z2 z2 |
+%
+[V:RH] z2 D,^F, C2 | z2 G,A, B,C | [A,D-]2 [B,D]4 | z2 D,E, G,2 | z2 D,E, G,2 |
+[V:LH] D,,A,, z2 z2 | G,,D, z2 z2 | [G,,F,]4 G,,2 | C,,G,, z2 z2 | C,,G,, z2 z2 |
+%
+[V:RH] z2 G,A, C2 | z2 D,E, G,2 | z2 G,C ^F,2 | z2 A,2 B,2 | z2 C,D, E,G, | [E,G,C]4 |]
+[V:LH] F,,C, z2 z2 | C,,G,, z2 C,B,, | A,,E, z2 D,,2 | G,,F, z2 z2 | C,,G,, "_rit."!>(!z2 !>)!z2 | [C,,G,,]4 |]
