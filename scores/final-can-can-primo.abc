@@ -1,0 +1,43 @@
+X:1
+T:康康舞曲（高声部）
+C:Jacques Offenbach
+M:4/4
+L:1/4
+Q:"Allegro" 1/4=120
+%%staffsep 82
+%%score {RH | LH}
+V:RH clef=treble
+V:LH clef=treble
+K:G
+[V:RH] !f!."^1"d ."^4"a .a ."^5"b | .a .g .g .b | ."^1"c' .e' ."^5"g' .e' | .e' .d' d'2 |
+[V:LH] .!5!D .!2!A .A .!1!B | .A .G .G .B | .!5!c .e .!1!g .e | .e .d d2 |
+[V:RH] (!5!e' !2!f) .f .e' | (!4!d' !1!g) .g .b | !>!("^3"b "^2"a) !>!(b a) | !>!(b a) !>!(b a) |
+[V:LH] (!1!e !4!F) .F .e | (!2!d !5!G) .G .B | !>!(!3!B !4!A) !>!(B A) | !>!(B A) !>!(B A) |
+[V:RH] ."^1"d .a .a .b | .a .g .g .b | .c' .e' .g' .e' | .e' .d' d'2 |
+[V:LH] .!5!D .A .A .B | .A .G .G .B | .c .e .g .e | .e .d d2 |
+[V:RH] (e' f) .f .e' | (d' g) .g .b | !>!(b a) !>!(b a) | .a .g g2 |
+[V:LH] (e F) .F .e | (d G) .G .B | !>!(B A) !>!(B A) | .A .G G2 |
+[V:RH] !ff!!tenuto!"^5"b2 !tenuto!g2 | !tenuto!e2 !tenuto!"^1"d2 | !mf!."^5"d' ."^2"a .b .c' | .b .a g2 |
+[V:LH] !tenuto!!1!B2 !tenuto!G2 | !tenuto!E2 !tenuto!!5!D2 | .!1!d .!4!A .B .c | .B .A G2 |
+[V:RH] !ff!!tenuto!b2 !tenuto!g2 | !tenuto!e2 !tenuto!d2 | !mf!."^2"^c ."^1"d .e ."^3"f | .a .g g2 |
+[V:LH] !tenuto!B2 !tenuto!G2 | !tenuto!E2 !tenuto!D2 | .!5!^C .D .E .!2!F | .A .G G2 |
+[V:RH] !ff!!tenuto!"^5"b2 !tenuto!g2 | !tenuto!e2 !tenuto!d2 | !mf!.d' .a .b .c' | .b .a g2 |
+[V:LH] !tenuto!!1!B2 !tenuto!G2 | !tenuto!E2 !tenuto!D2 | .d .A .B .c | .B .A G2 |
+[V:RH] !ff!!tenuto!b2 !tenuto!g2 | !tenuto!e2 !tenuto!d2 | !mf!."^2"^c ."^1"d .e .f | !<(!."^4"g ."^1"d .f .d |
+[V:LH] !tenuto!B2 !tenuto!G2 | !tenuto!E2 !tenuto!D2 | .!5!^C .D .E .F | .!2!G .!5!D .F .D |
+[V:RH] .g .d .f !<)!.d | !f!!>!g !>!g !>!g !>!g | !>!g !>!g !>!g !>!g | "^C 大调"!>!"^8va"c4 |
+[V:LH] .G .D .F .D | !>!G !>!G !>!G !>!G | !>!G !>!G !>!G !>!G | !>!c4 |
+[V:RH] ("^8va"!2!d "^8va"=f "^8va"e "^8va"d) | !tenuto!"^8va"g2 !tenuto!"^8va"g2 | ("^8va"!4!g "^8va""^ "a "^8va""^2""^ "e "^8va"=f) | !tenuto!"^8va"d2 !tenuto!"^8va"d2 |
+[V:LH] (!4!d =f e d) | !tenuto!g2 !tenuto!g2 | (!2!g a !4!e =f) | !tenuto!d2 !tenuto!d2 |
+[V:RH] ("^8va"d "^8va"=f "^8va"e "^8va"d) | ."^8va""^1"c "^8va"!5!c' "^8va"b "^8va"a | "^8va"g "^8va"!1!=f "^8va"!3!e "^8va"d | !>!"^8va"c4 |
+[V:LH] (d =f e d) | .!5!c !1!c' b a | !1!g =f e d | !>!c4 |
+[V:RH] ("^8va"!2!d "^8va"=f "^8va"e "^8va"d) | !tenuto!"^8va"g2 !tenuto!"^8va"g2 | ("^8va"g "^8va""^ "a "^8va""^ "e "^8va"=f) | !tenuto!"^8va"d2 !tenuto!"^8va"d2 |
+[V:LH] (!4!d =f e d) | !tenuto!g2 !tenuto!g2 | (g a e =f) | !tenuto!d2 !tenuto!d2 |
+[V:RH] ("^8va"d "^8va"=f "^8va"e "^8va"d) | "^8va"!1!c z (!<(!"^8va"!2!c2 | "^8va""^3""^1"[Bd]2 !<)!"^8va""^4""^2"[_Be]2) | "^più"!f!("^8va""^5""^2""^1""^ "[A-c-g] "^8va""^4""^ "[Ac=f] "^8va""^5""^ "b "^8va"a) |
+[V:LH] (d =f e d) | c z (!4!c2 | (d2 e2)) | !1!=f2 (!1!b a) |
+[V:RH] ("^8va"g "^8va"=f "^8va""^1"e "^8va""^2"d) | "^8va"c z (!<(!"^8va"c2 | "^8va"[Bd]2 !<)!"^8va"[_Be]2) | "^più"!f!("^8va"[A-c-g] "^8va""^ "[Ac=f] "^8va""^ "b "^8va"a) |
+[V:LH] ("_3"g "_1"=f e d) | c z (c2 | (d2 e2)) | =f2 (b a) |
+[V:RH] ("^8va"g "^8va"=f "^8va"e "^8va"d) | !mp!."^8va""^1"c ."^8va""^5"g !<(!."^8va""^2"d ."^8va"e | ."^8va"c ."^8va"g ."^8va"d ."^8va"e | ."^8va"c ."^8va"g ."^8va"d ."^8va"e |
+[V:LH] (g =f e d) | .!5!c .!1!g .!4!d .e | .c .g .d .e | .c .g .d .e |
+[V:RH] ."^8va"c ."^8va"g ."^8va"d !<)!."^8va"e | !ff!."^8va"c z ."^8va"[!1!c!2!e!3!g!5!c'] z |]
+[V:LH] .c .g .d .e | .c z .[!5!c!3!e!1!g] z |]

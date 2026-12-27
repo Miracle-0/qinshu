@@ -1,0 +1,20 @@
+X:1
+T:F 大调合奏：Bright Lights Boogie
+M:4/4
+L:1/4
+Q:"With energy" 1/4=120
+%%score {RH | LH}
+V:RH clef=treble
+V:LH clef=bass
+K:C
+[V:RH] z2 z !2!D | F D z2 | z2 z D | !3!_E4 |
+[V:LH] !mf!!5!F, A, C z | z2 C A, | F, A, C z | z4 |
+%
+[V:RH] z !2!D F G | "^LH""^over""_2"_A "^RH"G F D | z D F D | !3!E4 |
+[V:LH] !2!_B, z z2 | z4 | _B, z z2 | !<(!C _B, A, !<)!G, |
+%
+[V:RH] z2 z !2!D | F D z2 | z2 z D | !3!_E4 |
+[V:LH] !f!!5!F, A, C z | z2 C A, | F, A, C z | z4 |
+%
+[V:RH] z !2!D F D | z C F C | D C D E | F4 |]
+[V:LH] !mf!!2!_B, z z2 | "^cresc."A, z z2 | _B,4 | !f!A,2 F,2 |]

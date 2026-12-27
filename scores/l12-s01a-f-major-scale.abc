@@ -1,0 +1,11 @@
+X:1
+T:F 大调音阶指法
+M:4/4
+L:1/4
+Q:1/4=80
+%%score {RH | LH}
+V:RH clef=treble
+V:LH clef=bass
+K:F
+[V:RH] !1!F !2!G !3!A !4!B | !1!"^pass 1 under 4"c !2!d !3!e !4!f | !4!f !3!e !2!d !1!c | !4!"^cross 4 over 1"B !3!A !2!G !1!F |]
+[V:LH] !5!F,, !4!G,, !3!A,, !2!B,, | !1!C, !3!"_cross 3 over 1"D, !2!E, !1!F, | !1!F, !2!E, !3!"_pass 1 under 3"D, !1!C, | !2!B,, !3!A,, !4!G,, !5!F,, |]

@@ -1,0 +1,23 @@
+X:1
+T:合奏：Amazing Grace（高声部）
+M:3/4
+L:1/8
+Q:"Moderately slow" 1/4=76
+%%score {RH | LH}
+V:RH clef=treble
+V:LH clef=bass
+K:C
+[V:RH] z2 | (!1!C4 EC | E4 D2) | z6 | z6 | (!1!C4 EC |
+w: maz- ing _ grace, how saved a _
+[V:LH] !mf!!4!G,2 | z6 | z6 | (!1!C4 A,2 | G,4) G,2 | z6 |
+w: A- sweet the sound That
+%
+[V:RH] E4 D2 | G6- | G4) (E2 | G3 E GE | C4) z2 | z6 |
+w: wretch like me! * I once _ was _ lost,
+[V:LH] z6 | z6 | z6 | z6 | z2 z2 !4!G,2 | (A,3 C CA, |
+w: but now _ I'm _
+%
+[V:RH] z6 | (C4 EC | !3!E4 D2) | z2 ("_(rit. 2nd time)"!3!E2 !5!G2 | !fermata!"_LH""_3"c4) y :|
+w: | blind but _ | now I | |
+[V:LH] G,4) G,2 | z6 | !4!G,2 A,2 B,2 | "_Ped."!>(!C4 !>)!z2 | z4 "_*"y :|
+w: found, Was | | | see. |

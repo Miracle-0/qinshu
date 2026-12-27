@@ -1,0 +1,29 @@
+X:1
+T:康康舞曲（低声部）
+C:Jacques Offenbach
+M:4/4
+L:1/4
+Q:"Allegro" 1/4=120
+%%staffsep 102
+%%score {RH | LH}
+V:RH clef=bass
+V:LH clef=bass
+K:G
+[V:RH] !f!z [!2!A,!4!C] [A,C] [A,C] | z [!1!G,!3!B,!5!D] [G,B,D] [G,B,D] | z [!1!G,!3!C!5!E] [G,CE] [G,CE] | z [G,B,D] [G,B,D] [G,B,D] |
+[V:LH] !1!A,,2 !5!D,,2 | !5!G,,2 B,,2 | !3!C,2 !1!E,2 | G,,2 B,,2 |
+[V:RH] z [!1!F,!4!C!5!D] [F,CD] [F,CD] | z [G,B,D] [G,B,D] [G,B,D] | z [!1!G,!3!^C!5!E] [G,^CE] [G,^CE] | z [F,=CD] [F,CD] [F,CD] |
+[V:LH] A,,2 D,,2 | !5!B,,,2 !1!G,,2 | !4!A,,2 !2!^C,2 | D,2 D,2 |
+[V:RH] z [A,C] [A,C] [A,C] | z [G,B,D] [G,B,D] [G,B,D] | z [G,CE] [G,CE] [G,CE] | z [G,B,D] [G,B,D] [G,B,D] |
+[V:LH] !4!A,,2 !1!D,2 | G,,2 B,,2 | C,2 E,2 | G,,2 B,,2 |
+[V:RH] z [F,CD] [F,CD] [F,CD] | z [G,B,D] [G,B,D] [G,B,D] | z [F,CD] [F,CD] [F,CD] | z [G,B,D] [G,B,D]2 |
+[V:LH] A,,2 D,2 | !5!B,,2 !1!G,2 | C,2 D,2 | !1!G, z !5!G,,2 |
+[V:RH] !ff!!tenuto!"^5"B,2 !tenuto!G,2 | !tenuto!E,2 !tenuto!"^1"D,2 | !mf!z [!1!F,!4!C!5!D] [F,CD] [F,CD] | z [G,B,D] [G,B,D]2 |
+[V:LH] !tenuto!!1!B,,2 !tenuto!G,,2 | !tenuto!E,,2 !tenuto!!5!D,,2 | !tenuto!!4!A,,2 !tenuto!"^1"D,2 | !tenuto!G,,2 !tenuto!D,2 |
+[V:RH] !ff!!tenuto!B,2 !tenuto!G,2 | !tenuto!E,2 !tenuto!D,2 | !mf!z [!1!^F,!3!A,!5!=C] [F,A,C] [F,A,C] | z [G,B,D] [G,B,D]2 |
+[V:LH] !tenuto!B,,2 !tenuto!G,,2 | !tenuto!E,,2 !tenuto!D,,2 | A,,2 D,2 | !5!G,, !1!D, G,,2 |
+[V:RH] !ff!!tenuto!B,2 !tenuto!G,2 | !tenuto!E,2 !tenuto!D,2 | !mf!z [F,CD] [F,CD] [F,CD] | z [G,B,D] [G,B,D]2 |
+[V:LH] !tenuto!B,,2 !tenuto!G,,2 | !tenuto!E,,2 !tenuto!D,,2 | !tenuto!A,,2 !tenuto!D,2 | !tenuto!G,,2 !tenuto!D,2 |
+[V:RH] !ff!!tenuto!B,2 !tenuto!G,2 | !tenuto!E,2 !tenuto!D,2 | !mf!z [F,A,=C] [F,A,C] [F,A,C] | !<(![!1!D,!3!G,!5!B,]2 [!1!D,!3!A,!5!C]2 |
+[V:LH] !tenuto!B,,2 !tenuto!G,,2 | !tenuto!E,,2 !tenuto!D,,2 | A,,2 D,2 | !5!G,,2 A,,2 |
+[V:RH] [D,G,B,]2 !<)![D,A,C]2 | !f!!>!.[D,G,B,] z z2 | z4 | [K:clef=treble] "^C 大调"!f!z [!1!C!3!E!5!G] [CEG] [CEG] | [K:clef=treble] z [!1!B,!2!D!4!=F!5!G] [B,DFG] [B,DFG] | z [CEG] [CEG] [CEG] | [K:clef=treble] z [CEG] [CEG] [CEG] | z [B,D=FG] [B,DFG] [B,DFG] | [K:clef=treble] z [B,D=FG] [B,DFG] [B,DFG] | .[CEG] z z2 | [K:clef=treble] [B,D=FG]4 | z [CEG] [CEG] [CEG] | [K:clef=treble] z [B,D=FG] [B,DFG] [B,DFG] | z [CEG] [CEG] [CEG] | [K:clef=treble] z [CEG] [CEG] [CEG] | z [B,D=FG] [B,DFG] [B,DFG] | [K:clef=treble] z [B,D=FG] [B,DFG] [B,DFG] | [CEG] z (!<(!!2!C2 | [K:clef=treble] [!1!B,!3!D]2 !<)![!2!_B,!4!E]2) | "^più"!f![!1!A,!5!=F] z z2 | [K:clef=treble] [!1!G,!2!D!5!=F]4 | [!1!G,!3!C!5!E] z (!<(!C2 | [K:clef=treble] [B,D]2 !<)![_B,E]2) | "^più"!f![A,=F] z z2 | [K:clef=treble] [G,D=F]4 | !mp!.[!1!C!3!E] z !<(!.[!1!B,!4!=F!5!G] z | [K:clef=treble] .[CEG] z .[B,=FG] z | .[CEG] z .[B,=FG] z | [K:clef=treble] .[CEG] z !<)!.[B,=FG] z | !ff!.[CEG] z .[CEG] z |]
+[V:LH] G,,2 A,,2 | !>!.G,, z z2 | z4 | !5!C,2 !1!G,2 | !5!G,,2 B,,2 | C,2 E,2 | G,2 E,2 | !4!B,,2 !1!G,2 | G,,2 B,,2 | .C, z z2 | G,,4 | C,2 G,2 | G,,2 B,,2 | C,2 E,2 | G,2 E,2 | B,,2 G,,2 | G,,2 B,,2 | C, z (!2!C,2 | !3!B,,2 !4!_B,,2) | A,, z z2 | G,,4 | [!5!C,,!1!C,] z (C,2 | B,,2 _B,,2) | A,, z z2 | G,,4 | .!1!C, z .!4!G,, z | .C, z .G,, z | .C, z .G,, z | .C, z .G,, z | .!1!C, z .!5!C,, z |]
